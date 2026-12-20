@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Rahul Gawade</h1>
-<h3 align="center">A passionate Backend developer from India</h3>
+<h3 align="center">A passionate Software Engineer from India</h3>
 
 <img align="right" alt="coding" width="400" src="https://64.media.tumblr.com/579cc56a2a59ad71cf1c5afb0f0005fc/tumblr_ov7siwHIkP1ue08b9o1_500.gif">
 
