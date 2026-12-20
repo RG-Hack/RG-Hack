@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img">
+<style>
+text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.gw{animation:g 3s ease-in-out infinite}@keyframes g{0%,100%{opacity:.85}50%{opacity:1}}
+</style>
+<defs></defs>
+<rect width="1000" height="300" fill="#050B1F"/>
+<text class="m" x="500" y="46" font-size="13" font-weight="700" fill="#9AA4BF" text-anchor="middle" letter-spacing="3">03 / KEEP EXPLORING</text>
+<text x="500" y="128" font-size="72" font-weight="900" fill="#fff" text-anchor="middle" letter-spacing="-3">Follow the signal.</text>
+<text x="500" y="170" font-size="17" fill="#9AA4BF" text-anchor="middle">See the latest commits and experiments on the</text>
+<text x="500" y="195" font-size="17" fill="#9AA4BF" text-anchor="middle">complete GitHub profile.</text>
+<rect class="gw" x="352" y="218" width="296" height="52" rx="26" fill="#5CE1FF"/>
+<text x="500" y="251" font-size="16" font-weight="800" fill="#050B1F" text-anchor="middle">Open @RG-Hack on GitHub ↗</text>
+</svg>
